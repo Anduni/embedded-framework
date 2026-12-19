@@ -1,7 +1,7 @@
 #pragma once
 #include <Adafruit_GFX.h>
 #include <Adafruit_SH110X.h>
-#include "EventSystemUser.h"
+#include <EventSystemUser.h>
 
 class DisplayManager : public EventSystemUser {
 public:

@@ -1,6 +1,6 @@
 #pragma once
-#include "EventSystemUser.h"
-#include "Adafruit_SHTC3.h"
+#include <EventSystemUser.h>
+#include <Adafruit_SHTC3.h>
 
 // read data from SHTC3 sensor
 class SensorService : public EventSystemUser {

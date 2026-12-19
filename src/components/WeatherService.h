@@ -1,5 +1,5 @@
 #pragma once
-#include "EventSystemUser.h"
+#include <EventSystemUser.h>
 
 // request weather data from open-meteo
 class WeatherService : public EventSystemUser {

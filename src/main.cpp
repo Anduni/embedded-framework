@@ -3,17 +3,16 @@
 #include <WiFi.h>
 #include <HTTPClient.h>
 #include <Wire.h>
+#include <EventSystem.h>
 
 #include "Config.h"
 #include "AppState.h"
-#include "EventSystem.h"
-
-#include "WifiManager.h"
-#include "DisplayManager.h"
-#include "SensorService.h"
-#include "WeatherService.h"
-
 #include "Diagnostic.h"
+
+#include "components/WifiManager.h"
+#include "components/DisplayManager.h"
+#include "components/SensorService.h"
+#include "components/WeatherService.h"
 
 // setup state and eventsystem
 AppState state;
