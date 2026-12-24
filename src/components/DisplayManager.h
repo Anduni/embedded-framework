@@ -10,4 +10,5 @@ public:
     void render ();
 private:
     Adafruit_SH1106G display = Adafruit_SH1106G(128, 64, &Wire, -1);
+    const char* m_componentName = "Display";
 };

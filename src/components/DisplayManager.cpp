@@ -11,7 +11,7 @@ void DisplayManager::init () {
 
     
     if (!display.begin(0x3C, true)) {
-        Serial.println("[Display] ERROR: SH1106 allocation or I2C init failed");
+        Logger::log(Loglevel::ERROR, m_componentName, "SH1106 allocation or I2C init failed");
         return; // prevents storeProhibited crash
     }
     m_available = true;
@@ -31,7 +31,7 @@ void DisplayManager::render () {
     display.setCursor(0, 0);
     
     // display output
-    display.printf("wifi:%s\n\n", m_state->wifiConnected ? m_state->ip.c_str() : "not connected");
+    display.printf("wifi:%s\n\n", m_state->wifiConnected ? m_state->ip : "not connected");
     display.printf("temp:%0.1fC\nhum:%d%%\n\n", m_state->indoor.temperature, m_state->indoor.humidity);
     display.printf("temp:%0.1fC\nhum:%d%%\nwc:%d\n", m_state->outdoor.temperature, m_state->outdoor.humidity, m_state->outdoor.weathercode);
     

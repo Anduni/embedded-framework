@@ -8,4 +8,5 @@ public:
     void init () override;
 private:
     void onWifiEvent (WiFiEvent_t event, WiFiEventInfo_t info);
+    const char* m_componentName = "Wifi";
 };

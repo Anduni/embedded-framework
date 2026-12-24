@@ -8,4 +8,5 @@ public:
     void init () override;
 private:
     void fetch ();
+    const char* m_componentName = "Weather";
 };

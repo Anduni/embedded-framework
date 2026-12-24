@@ -1,5 +1,4 @@
 #pragma once
-#include <Arduino.h>
 
 struct WeatherData {
     float temperature = 0.0;
@@ -14,7 +13,7 @@ struct IndoorData {
 
 struct AppState {
     bool wifiConnected = false;
-    String ip = "0.0.0.0";
+    char ip[16] = "0.0.0.0";
     WeatherData outdoor;
     IndoorData indoor;
 };

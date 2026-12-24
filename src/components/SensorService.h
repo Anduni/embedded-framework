@@ -10,4 +10,5 @@ public:
     void read ();
 private:
     Adafruit_SHTC3 shtc3 = Adafruit_SHTC3();
+    const char* m_componentName = "Sensor";
 };
